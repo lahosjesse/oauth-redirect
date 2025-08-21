@@ -1,0 +1,20 @@
+<!-- === arquivo: tiktok_oauth2callback.html === -->
+<!doctype html>
+<html lang="pt-br">
+  <meta charset="utf-8">
+  <title>TikTok OAuth Callback</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 5rem auto; line-height: 1.5 }
+    code { background:#f4f4f4; padding:2px 4px; border-radius:4px }
+    .box { padding:1rem; border:1px solid #ddd; border-radius:8px; background:#fafafa }
+  </style>
+  <h1>✅ Autorizado</h1>
+  <p>Copie a URL completa desta página (ela contém <code>?code=...</code>) e cole no terminal do bootstrap.</p>
+  <div class="box">
+    <strong>URL atual:</strong>
+    <div id="u"></div>
+  </div>
+  <script>
+    document.getElementById('u').textContent = window.location.href;
+  </script>
+</html>
